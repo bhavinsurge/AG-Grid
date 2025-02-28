@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.ag-floating-filter-input {
+  color: black !important;  /* Change to any color you prefer */
+}
+.ag-header-cell-label {
+  font-size: 15px !important;
+  font-weight: bold !important;
+  font-family: Arial, sans-serif !important;
+  text-transform: uppercase;
+}
+
+.ag-filter-toolpanel-header {
+  color: black;
+  font-weight: 500;
+}
+
+.ag-filter-toolpanel-search input::placeholder {
+  color: black !important;
+}
+
+.ag-filter-toolpanel-search input {
+  color: black !important;}

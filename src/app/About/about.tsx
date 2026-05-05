@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {
   faSquarePhone,
   faEnvelopeCircleCheck,
@@ -15,11 +16,13 @@ export default function About() {
         <section className="pt-[70px]">
           <p className="font-semibold text-[18px] italic">Nice to meet you!</p>
           <p className="text-[48px] uppercase font-bold pb-10">welcome to...</p>
-          <img
+          <Image
             src="/Image.png"
             alt="Profile Photo"
             className="h-[380px] w-[350px]"
-          ></img>
+            width={350}
+            height={380}
+          />
           <div className="pt-10">
             <p className="text-[45px] -mb-[20px]  font-extrabold uppercase text-transparent bg-clip-text bg-[linear-gradient(90deg,#B86ADF_0%,#FF6C63_20%,#FF6C63_55%,#FFB147_0%)]">
               Bhavin Suthar
@@ -81,7 +84,7 @@ export default function About() {
             <p className="mt-5">
               Hello there! My name is{" "}
               <span className="text-purple-500">Bhavin Suthar</span>. I am a web
-              designer & developer, and I'm very passionate and dedicated to my
+              designer & developer, and I&apos;m very passionate and dedicated to my
               work.
             </p>
             <p className="mt-5">
@@ -97,7 +100,7 @@ export default function About() {
             />
             <p>
               You might not think that programmers are artists, but programming
-              is an extremely creative profession. It's logic-based creativity.
+              is an extremely creative profession. It&apos;s logic-based creativity.
               - John Romero
             </p>
           </div>
@@ -110,7 +113,7 @@ export default function About() {
           <h1 className="text-[48px] font-[700] uppercase">my experience</h1>
           <p className="text-[18px] font-[400]">
             Hello there! My name is Bhavin Suthar. I am a web designer &
-            developer, and I'm very passionate and dedicated to my work.
+            developer, and I&apos;m very passionate and dedicated to my work.
           </p>
           <a
             href="your-file.pdf"

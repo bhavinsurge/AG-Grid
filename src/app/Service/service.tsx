@@ -192,6 +192,7 @@
 // // }
 
 "use client";
+import Image from "next/image";
 import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
 
@@ -231,7 +232,7 @@ const SpecialtiesList = () => {
   };
 
   return (
-    <div id="service"className="ml-[250px] border-b-2 h-screen pt-20 p">
+    <div id="service" className="ml-[250px] border-b-2 h-screen pt-20 p">
       <div className="max-w-5xl mx-auto p-6">
         <h3 className="text-[18px] italic font-[600] mb-2">Service</h3>
         <h2 className="text-4xl font-bold mb-6">
@@ -241,11 +242,10 @@ const SpecialtiesList = () => {
           {specialties.map((item, index) => (
             <div key={index} className="border-b border-gray-300">
               <button
-                className={`w-full flex items-center justify-between text-left py-4 transition-colors duration-300 ${
-                  selectedIndex === index
-                    ? "text-pink-500 font-bold"
-                    : "text-black font-extrabold"
-                } text-2xl`}
+                className={`w-full flex items-center justify-between text-left py-4 transition-colors duration-300 ${selectedIndex === index
+                  ? "text-pink-500 font-bold"
+                  : "text-black font-extrabold"
+                  } text-2xl`}
                 onClick={() => setSelectedIndex(index)}
               >
                 <div className="flex items-center space-x-3">
@@ -262,14 +262,17 @@ const SpecialtiesList = () => {
                   )}
                 </button>
               </button>
-              
+
               {openIndex === index && (
                 <div className="flex gap-6 pl-6 pr-4 pb-4 items-start transition-all duration-300">
                   {item.image && (
-                    <img
+                    <Image
                       src={item.image}
                       alt={item.title}
                       className="w-40 h-24 object-cover rounded-lg"
+                      width={160}
+                      height={96}
+                      unoptimized
                     />
                   )}
                   <p className="text-gray-600 text-lg">{item.description}</p>
